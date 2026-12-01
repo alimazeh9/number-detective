@@ -1,17 +1,39 @@
-# project001
+# 🔎 Number Detective
 
-A new Flutter project.
+Number Detective is an interactive mobile game developed using Dart and Flutter. It combines logical thinking, number guessing, and general knowledge challenges.
 
-## Getting Started
+## 🎮 How to Play
 
-This project is a starting point for a Flutter application.
+- Guess the secret number between 1 and 50.
+- You have 7 attempts and 2 random clues.
+- Guess correctly to unlock the Mystery Challenge.
+- Answer the trivia question correctly to reveal a mystery reward!
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Features
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Random number generation
+- Six different clue types
+- 50 multiple-choice trivia questions
+- 50 unique mystery reward images
+- Interactive, color-changing answer buttons
+- Two interconnected game pages
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Technologies Used
+
+- Dart
+- Flutter
+- Android Studio
+- Git & GitHub
+
+## 🚀 Running the Application
+
+Clone the repository, open the project in Android Studio, and run:
+
+```bash
+flutter pub get
+flutter run
+```
+
+## 🎓 Academic Project
+
+Developed as part of the CSCI410 Mobile Application course.
